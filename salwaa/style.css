@@ -1,0 +1,236 @@
+body {
+    background-color: rgb(222, 225, 226);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    padding-bottom: 90px;
+}
+
+.main-header {
+    width: 100%;
+    background-color: rgb(4, 3, 100);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.brand h1 {
+    color: rgb(253, 253, 255);
+    margin: 0;
+    font-size: 28px;
+}
+
+.main-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+
+.main-nav li {
+    margin: 0;
+}
+
+.main-nav a {
+    position: relative;
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: rgb(250, 250, 251);
+    font-weight: bold;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.main-nav a:hover {
+    background-color: rgb(115, 166, 216);
+    color: white;
+    transform: translateY(-5px);  
+}
+
+.main-nav a.active {
+    background-color: rgb(136, 145, 136);
+    color: white;
+    box-shadow: 0 5px;
+}
+
+.form-section {
+    max-width: 650px;
+    margin: 30px 0 40px 20px;
+    padding: 0;
+}
+
+.form-section h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: rgb(4, 3, 100);
+}
+
+.form-container {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 15px 20px;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.form-label {
+    font-weight: bold;
+}
+
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container select,
+.form-container textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.radio-group, .checkbox-group {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.form-table {
+    border-collapse: collapse;
+}
+
+.form-table td {
+    padding: 8px 5px;
+    vertical-align: middle;
+}
+
+.form-table td:nth-child(2) {
+    text-align: center;
+    font-weight: bold;
+    padding-right: 10px;
+}
+
+.form-table td:first-child {
+    font-weight: bold;
+}
+
+.card-box {
+    max-width: 650px;
+    margin: 30px 0 30px 20px;
+    padding: 0;
+}
+
+.card-box h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: rgb(4, 3, 100);
+}
+
+.card-box table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.gallery-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.gallery-title {
+    text-align: center;
+    color: rgb(4, 3, 100);
+    margin-bottom: 30px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.youtube-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    background-color: #101666;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.03);
+}
+.main-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #061e6b;
+    color: #ffffff;
+    z-index: 1000;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 8px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.footer-nav {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.footer-nav a {
+    padding: 6px 12px;
+    color: #ffccd5;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.footer-nav a:hover {
+    background-color: #ff758f;
+    color: #ffffff;
+}
+
+.footer-copyright {
+    border-top: 1px solid #0f2480;
+    padding: 6px;
+    text-align: center;
+    color: #ffb6c1;
+    font-size: 11px;
+}
